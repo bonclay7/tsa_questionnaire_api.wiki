@@ -61,5 +61,7 @@ http://52.10.153.232:8080/user/
       "login": "user"
     }
 
-### Liste des utilisateurs   
+### Affichage d'un utilisateur   
 ### Modification d'un utilisateur   
+### Liste des utilisateurs   
+   
