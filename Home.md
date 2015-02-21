@@ -1,6 +1,9 @@
 ## Welcome to the TSA API documentation!  
 
 
+1. [Swagger Documentation link](#swagger)
+2. [Authentification](#setup)
+
 ### Swagger documentation   
 http://52.10.153.232:8080/api/spec.html
 
