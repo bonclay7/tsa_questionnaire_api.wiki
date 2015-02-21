@@ -52,13 +52,14 @@ http://52.10.153.232:8080/user/
 
 **Réponse** :  
 
-      HTTP 201
-      {
-        "creationDate": "Sat, 21 Feb 2015 15:12:29 -0000",
-        "email": "user@ecp.fr",
-        "firstname": "user",
-        "lastname": "user",
-        "login": "user"
-      }
+    HTTP 201
+    {
+      "creationDate": "Sat, 21 Feb 2015 15:12:29 -0000",
+      "email": "user@ecp.fr",
+      "firstname": "user",
+      "lastname": "user",
+      "login": "user"
+    }
 
 ### Liste des utilisateurs   
+### Modification d'un utilisateur   
