@@ -1,5 +1,5 @@
 <a name="connect" />
-# Connexion
+### Connexion
 http://52.10.153.232:8080/authenticate/   
 
 **Requête** :  
@@ -16,7 +16,7 @@ http://52.10.153.232:8080/authenticate/
     }
 
 <a name="disconnect" />
-# Déconnexion  
+### Déconnexion  
 http://52.10.153.232:8080/authenticate/   
 
 **Requête** :  
