@@ -1,4 +1,4 @@
 * [Home](Home)  
 * [Authentification](Authentication) 
-    * [Connexion] (Authentication#Connect)
-    * [Déconnexion] (Authentication#Disconnect)
+    * [Connexion] (Authentication#connect)
+    * [Déconnexion] (Authentication#disconnect)
