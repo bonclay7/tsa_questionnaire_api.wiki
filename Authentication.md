@@ -1,0 +1,15 @@
+### Authentification d'un utilisateur    
+http://52.10.153.232:8080/authenticate/   
+
+**Requête** :  
+
+    $ curl http://52.10.153.232:8080/authenticate/ -X POST -v -H "X-Login: login" -H "X-Password: password"  
+
+**Réponse** :       
+
+    HTTP 201
+    {
+      "creationDate": "2015-02-19 19:45:26.060843", 
+      "token": "9c9074aad0ff25c3eb50c4e1e48094fa5d992254cff3f630c20b321651d3d251", 
+      "user": "login"
+    }
