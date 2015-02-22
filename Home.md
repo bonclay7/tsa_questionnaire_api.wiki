@@ -1,7 +1,7 @@
 ## Welcome to the TSA API documentation!  
 
 
-1. [Swagger Documentation link](#swagger)
+1. [Swagger Documentation link](#printUser)
 2. [Authentification](#authentification-dun-utilisateur)
 
 ### Swagger documentation   
@@ -61,7 +61,7 @@ http://52.10.153.232:8080/user/
       "login": "user"
     }
 
-### Affichage d'un utilisateur   
+### [[Affichage d'un utilisateur|printUser]]   
 ### Modification d'un utilisateur   
 ### Liste des utilisateurs   
    
