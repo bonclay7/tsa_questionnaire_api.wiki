@@ -1,4 +1,4 @@
-### Authentification d'un utilisateur    
+## Connexion
 http://52.10.153.232:8080/authenticate/   
 
 **Requête** :  
