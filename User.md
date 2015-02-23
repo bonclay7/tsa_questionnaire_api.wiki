@@ -23,8 +23,8 @@ http://52.10.153.232:8080/user/
       "lastname": "Bidi"
     }
 
-<a name="disconnect" />
-### Déconnexion  
+<a name="infos" />
+### Infos sur un utilisateur  
 http://52.10.153.232:8080/authenticate/   
 
 **Requête** :  
