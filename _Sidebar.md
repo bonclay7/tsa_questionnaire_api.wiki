@@ -7,3 +7,8 @@
     * [Infos] (User#infos)
     * [Modification] (User#update)
     * [Delete] (User#delete)
+* [Questionnaire] (Quiz)
+    * [Creation d'un questionnaire] (Quiz#create)
+    * [Modification] (Quiz#edit)
+    * [Liste des questionnaires d'un utilisateur] (Quiz#list)
+    * [Details d'un questionnaire] (Quiz#details)
