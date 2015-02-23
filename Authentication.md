@@ -8,7 +8,7 @@ http://52.10.153.232:8080/authenticate/
 
 **Réponse** :       
 
-    HTTP 201
+    HTTP 200
     {
       "creationDate": "2015-02-19 19:45:26.060843", 
       "token": "9c9074aad0ff25c3eb50c4e1e48094fa5d992254cff3f630c20b321651d3d251", 
