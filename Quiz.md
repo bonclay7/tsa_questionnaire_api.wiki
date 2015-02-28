@@ -5,6 +5,7 @@ http://52.10.153.232:8080/quiz/
 **Requête** :  
 
     $ curl http://52.10.153.232:8080/quiz/ -X POST -v -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  
+
     {
      "title": "Quiz Example",
      "comments": "Ce quiz a pour but de recenser les parents d'autistes en Estounie",
@@ -27,73 +28,111 @@ http://52.10.153.232:8080/quiz/
        }
       ]
     }
+
+Ou alors, pour aller plus loin ...  
+
+**Requête** :  
+
+    $ curl http://52.10.153.232:8080/quiz/ -X POST -v -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  
+
+    {
+     "title": "Quiz TSA Estounie",
+     "comments": "Ce quiz a pour but de recenser les parents d'autistes en Estounie",
+     "language": "fr",
+     "questions": [
+       {
+        "number": 1,    
+        "type": "singleValue",    
+        "title": "Avez Vous des enfants ?",
+        "answersTemplate": [
+            {            
+                "number": 1,
+                "value": "Oui"
+            },
+            {
+                "number": 2,            
+                "value": "Non"
+            }
+        ]
+       },{
+        "number": 2,
+        "launchedBy": "1.1",
+        "type": "singleValue",
+        "rule": "^[1-9][0-9]?$",
+        "title": "Combien d'enfants avez vous ?",
+        "answersTemplate": [
+            {
+                "number":1,
+                "value": "^[1]$"
+            },
+            {
+                "number":2,
+                "value": "^[^1]$"
+            }
+        ]
+       },{
+        "number": 3,
+        "launchedBy": "2.1",
+        "type": "simple",    
+        "title": "Quel est le comportement de votre enfant ?"
+       },{
+        "number": 4,
+        "type": "simple",
+        "title": "où habitez vous ?"
+       }
+      ]
+     
+
 **Réponse** :       
 
     HTTP 201
     {
-      "creationDate": "2015-02-19 19:45:26.060843", 
-      "login": "hbidi",
-      "email": "hbidi@ecp.fr",
-      "firstname": "Hamid",
-      "lastname": "Bidi"
+      "quiz_id": "19"
     }
 
-<a name="infos" />
-### Infos sur un utilisateur  
-http://52.10.153.232:8080/user/{login}   
+<a name="update_quiz" />
+### Modification d'un quiz      
+http://52.10.153.232:8080/quiz/{quiz_id}      
+Modification des commentaires, de la langue ou du titre du quiz     
 
 **Requête** :  
  
-    $ curl http:52.10.153.232:8080/user/hbidi -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a" -X GET -v
+    $ curl http:52.10.153.232:8080/quiz/9 -X PATCH -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
 
-**Réponse** :       
-
-    HTTP 200
     {
-      "creationDate": "2015-02-19 19:45:26.060843", 
-      "login": "hbidi",
-      "email": "hbidi@ecp.fr",
-      "firstname": "Hamid",
-      "lastname": "Bidi"
-    }
-
-  
-<a name="update" />
-### Modifier un utilisateur
-http://52.10.153.232:8080/user/{login}   
-
-**Requête** :  
- 
-    $ curl http:52.10.153.232:8080/user/hbidi -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a" -X PUT -v
-    {
-      "login": "hbidi",
-      "email": "hbidi@ecp.fr",
-      "firstname": "Hamid",
-      "lastname": "Bidi",
-      "password": "popo"
+     	"comments": "Ce quiz est un test",
+     	"language": "fr",    
+     	"title": "Quiz Example 8"
     }
 
 **Réponse** :       
 
     HTTP 200
     {
-      "login": "hbidi",
-      "email": "hbidi@ecp.fr",
-      "firstname": "Hamid",
-      "lastname": "Bidi"
-    }
+    	"message": "modified 8"
+	}
 
 
-<a name="delete" />
-### Supprimer un utilisateur
-http://52.10.153.232:8080/user/{login}   
+<a name="add_questions" />
+### Ajout de questions
+http://52.10.153.232:8080/quiz/{quiz_id}      
+Ajouter une question à un quiz
 
 **Requête** :  
  
-    $ curl http:52.10.153.232:8080/user/hbidi -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a" -X DELETE -v
-    
+    $ curl http:52.10.153.232:8080/quiz/9 -X PATCH -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
+
+    {
+     	"comments": "Ce quiz est un test",
+     	"language": "fr",    
+     	"title": "Quiz Example 8"
+    }
+
 **Réponse** :       
 
     HTTP 200
-    {"message": "deleted"}
+    {
+    	"message": "modified 8"
+	}
+
 
