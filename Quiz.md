@@ -237,3 +237,32 @@ Affiche les détails d'un questionnaire
     }
 
 
+<a name="remove_questions" />
+### Suppression des questions d'un questionnaire
+http://52.10.153.232:8080/quiz/{quiz_id}/{question_id}
+Supprime les questions d'un questionnaire
+
+**Requête** :  
+ 
+    $ curl http:52.10.153.232:8080/quiz/10/1 -X DELETE -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
+
+
+**Réponse** :       
+
+    HTTP 204 No Content
+
+
+<a name="remove_quiz" />
+### Suppression d'un questionnaire
+http://52.10.153.232:8080/quiz/{quiz_id}
+SUpprime le questionnaire en entier et ses questions
+
+**Requête** :  
+ 
+    $ curl http:52.10.153.232:8080/quiz/9 -X DELETE -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
+
+
+**Réponse** :       
+
+    HTTP 204 No Content
+
