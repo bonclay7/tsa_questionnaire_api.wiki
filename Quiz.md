@@ -254,8 +254,8 @@ Supprime les questions d'un questionnaire
 
 <a name="remove_quiz" />
 ### Suppression d'un questionnaire
-http://52.10.153.232:8080/quiz/{quiz_id}
-SUpprime le questionnaire en entier et ses questions
+http://52.10.153.232:8080/quiz/{quiz_id}     
+Supprime le questionnaire en entier et ses questions
 
 **Requête** :  
  
