@@ -116,17 +116,31 @@ Modification des commentaires, de la langue ou du titre du quiz
 <a name="add_questions" />
 ### Ajout de questions
 http://52.10.153.232:8080/quiz/{quiz_id}      
-Ajouter une question à un quiz
+Ajouter une ou plusieurs questions à un quiz
 
 **Requête** :  
  
     $ curl http:52.10.153.232:8080/quiz/9 -X PATCH -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
 
     {
-     	"comments": "Ce quiz est un test",
-     	"language": "fr",    
-     	"title": "Quiz Example 8"
-    }
+      "questions": [
+        {
+         "number": 4,
+         "type": "simple",
+         "title": "où habitez vous ?"
+        },
+		{
+         "number": 5,
+         "type": "simple",
+         "title": "adresse ?"
+        },
+		{
+         "number": 6,
+         "type": "simple",
+         "title": "date de naissance ?"
+        }
+       ]
+     }
 
 **Réponse** :       
 
@@ -134,5 +148,42 @@ Ajouter une question à un quiz
     {
     	"message": "modified 8"
 	}
+
+<a name="list" />
+### Liste des questionnaires
+http://52.10.153.232:8080/quiz/
+Liste de tous les questionnaires (stats) sans les questions
+
+**Requête** :  
+ 
+    $ curl http:52.10.153.232:8080/quiz/ -X GET -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
+
+
+**Réponse** :       
+
+    HTTP 200
+    [
+        {
+            "_id": 10,
+            "comments": "Ce quiz a pour but de recenser les parents d'autistes en Estounie",
+            "createdBy": "sioAdmin",
+            "creationDate": "2015-02-26 16:28:30.957593",
+            "language": "fr",
+            "questionsCount": 3,
+            "title": "Quiz Example"
+        },
+        ...        
+        {
+            "_id": 14,
+            "comments": "Ce quiz a pour but de recenser les parents d'autistes en Estounie",
+            "createdBy": "sioAdmin",
+            "creationDate": "2015-02-26 17:43:00.668146",
+            "language": "fr",
+            "questionsCount": 3,
+            "title": "Quiz Example"
+        }        
+    ]
+
+
 
 
