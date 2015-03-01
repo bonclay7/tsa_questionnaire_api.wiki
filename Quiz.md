@@ -1,6 +1,6 @@
 <a name="creation" />
 ### Creation
-http://52.10.153.232:8080/quiz/   
+http://52.10.153.232:8080/quiz/      
 
 **Requête** :  
 
@@ -29,7 +29,7 @@ http://52.10.153.232:8080/quiz/
       ]
     }
 
-Ou alors, pour aller plus loin ...  
+Ou alors, pour aller plus loin ...     
 
 **Requête** :  
 
@@ -92,8 +92,8 @@ Ou alors, pour aller plus loin ...
 
 <a name="update_quiz" />
 ### Modification d'un quiz      
-http://52.10.153.232:8080/quiz/{quiz_id}      
-Modification des commentaires, de la langue ou du titre du quiz     
+http://52.10.153.232:8080/quiz/{quiz_id}          
+Modification des commentaires, de la langue ou du titre du quiz        
 
 **Requête** :  
  
@@ -115,8 +115,8 @@ Modification des commentaires, de la langue ou du titre du quiz
 
 <a name="add_questions" />
 ### Ajout de questions
-http://52.10.153.232:8080/quiz/{quiz_id}      
-Ajouter une ou plusieurs questions à un quiz
+http://52.10.153.232:8080/quiz/{quiz_id}         
+Ajouter une ou plusieurs questions à un quiz      
 
 **Requête** :  
  
@@ -151,8 +151,8 @@ Ajouter une ou plusieurs questions à un quiz
 
 <a name="list" />
 ### Liste des questionnaires
-http://52.10.153.232:8080/quiz/
-Liste de tous les questionnaires (stats) sans les questions
+http://52.10.153.232:8080/quiz/     
+Liste de tous les questionnaires (stats) sans les questions     
 
 **Requête** :  
  
@@ -186,9 +186,9 @@ Liste de tous les questionnaires (stats) sans les questions
 
 
 <a name="details" />
-### Détails d'un questionnaire
-http://52.10.153.232:8080/quiz/{quiz_id}
-Affiche les détails d'un questionnaire
+### Détails d'un questionnaire    
+http://52.10.153.232:8080/quiz/{quiz_id}     
+Affiche les détails d'un questionnaire     
 
 **Requête** :  
  
@@ -238,9 +238,9 @@ Affiche les détails d'un questionnaire
 
 
 <a name="remove_questions" />
-### Suppression des questions d'un questionnaire
-http://52.10.153.232:8080/quiz/{quiz_id}/{question_id}
-Supprime les questions d'un questionnaire
+### Suppression des questions d'un questionnaire      
+http://52.10.153.232:8080/quiz/{quiz_id}/{question_id}      
+Supprime les questions d'un questionnaire       
 
 **Requête** :  
  
@@ -253,9 +253,9 @@ Supprime les questions d'un questionnaire
 
 
 <a name="remove_quiz" />
-### Suppression d'un questionnaire
-http://52.10.153.232:8080/quiz/{quiz_id}     
-Supprime le questionnaire en entier et ses questions
+### Suppression d'un questionnaire      
+http://52.10.153.232:8080/quiz/{quiz_id}      
+SUpprime le questionnaire en entier et ses questions    
 
 **Requête** :  
  
@@ -265,3 +265,5 @@ Supprime le questionnaire en entier et ses questions
 **Réponse** :       
 
     HTTP 204 No Content
+
+
