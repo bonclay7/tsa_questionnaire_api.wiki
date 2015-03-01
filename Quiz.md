@@ -185,5 +185,55 @@ Liste de tous les questionnaires (stats) sans les questions
     ]
 
 
+<a name="details" />
+### Détails d'un questionnaire
+http://52.10.153.232:8080/quiz/{quiz_id}
+Affiche les détails d'un questionnaire
+
+**Requête** :  
+ 
+    $ curl http:52.10.153.232:8080/quiz/10 -X GET -H "Authorization: Bearer b9d8e13b9af4b3d85eb909adf3ea4e1eb4115c03b26f636d3009be34b9f0249a"  -v
+
+
+**Réponse** :       
+
+    HTTP 200
+    {
+        "_id": 10,
+        "comments": "Ce quiz a pour but de recenser les parents d'autistes en Estounie",
+        "createdBy": "sioAdmin",
+        "creationDate": "2015-02-26 16:28:30.957593",
+        "language": "fr",
+        "questions": [
+            {
+                "answersTemplate": [],
+                "creationDate": "2015-02-26 16:28:30.960940",
+                "launchedBy": null,
+                "number": 1,
+                "rule": null,
+                "title": "où habitez vous ?",
+                "type": "simple"
+            },
+            {
+                "answersTemplate": [],
+                "creationDate": "2015-02-26 16:28:30.962178",
+                "launchedBy": null,
+                "number": 2,
+                "rule": null,
+                "title": "adresse ?",
+                "type": "simple"
+            },
+            {
+                "answersTemplate": [],
+                "creationDate": "2015-02-26 16:28:30.964104",
+                "launchedBy": null,
+                "number": 3,
+                "rule": null,
+                "title": "date de naissance ?",
+                "type": "simple"
+            }
+        ],
+        "title": "Quiz Example"
+    }
 
 
