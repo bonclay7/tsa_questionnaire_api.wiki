@@ -9,6 +9,7 @@
     * [Delete] (User#delete)
 * [Questionnaire] (Quiz)
     * [Creation] (Quiz#create)
-    * [Modification] (Quiz#edit)
+    * [Modification] (Quiz#update_quiz)
+    * [Ajout de questions] (Quiz#add_questions)
     * [Liste] (Quiz#list)
     * [Details] (Quiz#details)
