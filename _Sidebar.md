@@ -11,6 +11,7 @@
     * [Creation] (Quiz#create)
     * [Modification] (Quiz#update_quiz)
     * [Ajout de questions] (Quiz#add_questions)
-    * [Suppresion de questions] (Quiz#update_questions)
     * [Liste] (Quiz#list)
     * [Details] (Quiz#details)
+    * [Suppresion de questions] (Quiz#remove_questions)
+    * [Suppresion du quiz] (Quiz#remove_quiz)
